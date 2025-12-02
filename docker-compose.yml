@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  streamlit:
+    build: .
+    container_name: streamlit_app
+    restart: always
+    network_mode: "host"   # container shares host network so it can access host:11434 (ollama)
+    volumes:
+      - ./:/app
+    environment:
+      - OLLAMA_HOST=localhost
+      - OLLAMA_PORT=11434

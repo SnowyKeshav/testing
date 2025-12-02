@@ -9,7 +9,7 @@ import time
 import difflib
 
 # ----- PAGE CONFIG -----
-st.set_page_config(page_title="AI EDA Grid Dashboard", layout="wide", page_icon="📊")
+st.set_page_config(page_title=" EDA Charts Dashboard", layout="wide",)
 
 # ----- HIDE SIDEBAR -----
 hide_sidebar = """
@@ -20,7 +20,7 @@ hide_sidebar = """
 """
 st.markdown(hide_sidebar, unsafe_allow_html=True)
 
-st.title("AI EDA Dashboard")
+st.title("EDA Dashboard")
 st.markdown("Ask for a chart — histogram, scatterplot, bar chart, boxplot, etc.")
 
 # ----- UPLOAD -----
